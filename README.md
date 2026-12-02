@@ -22,7 +22,7 @@
 
 这个仓库已开启 GitHub Pages，源分支为 `main`、目录为根目录 `/`。
 
-线上地址：`https://<你的用户名>.github.io/my-site/`
+线上地址：https://n1296156366-cmd.github.io/my-site/
 
 ## 技术说明
 
