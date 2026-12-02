@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>我的网站</title>
+<meta name="description" content="一个用 GitHub Pages 托管的个人网站。">
+<style>
+  :root{
+    --bg:#f7f7f5;
+    --card:#ffffff;
+    --ink:#1a1a1a;
+    --muted:#6b6b6b;
+    --line:#e6e6e2;
+    --accent:#2f6f5e;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#141614;
+      --card:#1c1f1d;
+      --ink:#f0f0ec;
+      --muted:#9a9d99;
+      --line:#2c302d;
+      --accent:#7fc8b0;
+    }
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:720px;margin:0 auto;padding:72px 24px 96px;}
+
+  header{margin-bottom:56px;}
+  .eyebrow{
+    display:inline-block;
+    font-size:12px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--accent);
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:4px 12px;
+    margin-bottom:24px;
+  }
+  h1{
+    font-size:clamp(32px,6vw,46px);
+    line-height:1.25;
+    margin:0 0 16px;
+    letter-spacing:-.02em;
+  }
+  .lede{font-size:17px;color:var(--muted);margin:0;max-width:46ch;}
+
+  section{margin-top:56px;}
+  h2{
+    font-size:13px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--muted);
+    font-weight:600;
+    margin:0 0 20px;
+  }
+
+  .cards{display:grid;gap:16px;}
+  @media (min-width:620px){ .cards{grid-template-columns:1fr 1fr;} }
+
+  .card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:22px 24px;
+    text-decoration:none;
+    color:inherit;
+    display:block;
+    transition:transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+  }
+  .card:hover{
+    transform:translateY(-3px);
+    border-color:var(--accent);
+    box-shadow:0 10px 28px rgba(0,0,0,.06);
+  }
+  .card h3{margin:0 0 6px;font-size:16px;}
+  .card p{margin:0;font-size:14px;color:var(--muted);}
+
+  footer{
+    margin-top:72px;
+    padding-top:24px;
+    border-top:1px solid var(--line);
+    font-size:13px;
+    color:var(--muted);
+    display:flex;
+    justify-content:space-between;
+    gap:16px;
+    flex-wrap:wrap;
+  }
+  footer a{color:var(--accent);text-decoration:none;}
+  footer a:hover{text-decoration:underline;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <span class="eyebrow">GitHub Pages</span>
+    <h1>你好，我是「你的名字」</h1>
+    <p class="lede">这里是我的个人主页。把这句话换成你想说的话，这个网站就属于你了。</p>
+  </header>
+
+  <section>
+    <h2>关于我</h2>
+    <p>我在做一件自己觉得有意思的事。平时会写点东西、拍点照片，也偶尔折腾一些没什么用但很好玩的项目。</p>
+    <p>这个页面是用纯 HTML 和 CSS 写的，没有任何依赖，托管在 GitHub Pages 上——免费、稳定，改完推上去就自动更新。</p>
+  </section>
+
+  <section>
+    <h2>找到我</h2>
+    <div class="cards">
+      <a class="card" href="https://github.com" target="_blank" rel="noopener">
+        <h3>GitHub</h3>
+        <p>代码和项目都放在这里</p>
+      </a>
+      <a class="card" href="mailto:you@example.com">
+        <h3>邮箱</h3>
+        <p>you@example.com</p>
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <span>© <span id="year">2026</span> 你的名字</span>
+    <span>用 <a href="https://pages.github.com" target="_blank" rel="noopener">GitHub Pages</a> 托管</span>
+  </footer>
+
+</div>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
